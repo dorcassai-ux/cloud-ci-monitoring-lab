@@ -13,10 +13,10 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          pythonn-verson: '3.10'
+          python-verson: '3.10'
           
       - name: Run Application
-        run: python app2.py
+        run: python app.py
         
       - name: Print Python Version
         run: python --version
