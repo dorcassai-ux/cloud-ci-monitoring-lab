@@ -1,1 +1,28 @@
+name: CI Pipeline
 
+on:
+  push:
+    branches: [ main ]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-verson: '3.10'
+          
+      - name: Run Application
+        run: python app.py
+        
+      - name: Print Python Version
+        run: python --version
+        
+      - name: Print message
+        run: echo "Build started successfully!"
+          
+        
+      
